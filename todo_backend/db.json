@@ -1,0 +1,25 @@
+{
+  "todos": [
+    {
+      "id": "1",
+      "title": "Obst kaufen"
+    },
+    {
+      "id": "2",
+      "title": "Milch kaufen"
+    },
+    {
+      "id": "3",
+      "title": "Torte backen"
+    },
+    {
+      "title": "Backen",
+      "id": "Oe1otByNJaI"
+    },
+    {
+      "title": "Schlafen",
+      "id": "W1gw63SJyC4"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
